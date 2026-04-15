@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.yourname.kalshi-btc-bot</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/path/to/repo/.venv/bin/python3</string>
+    <string>bot.py</string>
+    <string>--dry-run</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>/path/to/repo</string>
+
+  <!-- Auto-restart on crash -->
+  <key>KeepAlive</key>
+  <true/>
+
+  <!-- Start on login -->
+  <key>RunAtLoad</key>
+  <true/>
+
+  <!-- Wait 10s before restarting after a crash -->
+  <key>ThrottleInterval</key>
+  <integer>10</integer>
+
+  <!-- Bot stdout goes to paper_trade.log so the dashboard can read it -->
+  <key>StandardOutPath</key>
+  <string>/path/to/repo/logs/paper_trade.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>/path/to/repo/logs/bot.err.log</string>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PYTHONUNBUFFERED</key>
+    <string>1</string>
+  </dict>
+</dict>
+</plist>

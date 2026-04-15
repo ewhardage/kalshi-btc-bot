@@ -1,0 +1,16 @@
+# Kalshi BTC 15-Min Bot — Configuration
+# Copy this to config.yaml and fill in your credentials.
+
+# Your Kalshi API credentials
+# Get these from: https://kalshi.com/profile/api-access
+kalshi_key_id: ""          # Your Key ID (UUID)
+kalshi_key_path: "kalshi_private_key.pem"   # Path to your RSA private key PEM file
+
+# Strategy tuning (these match the best backtest config — change carefully)
+momentum_strategy:
+  edge_threshold: 0.04      # Minimum edge in dollars to enter (4 cents)
+  profit_take_pct: 0.08     # Exit when position up 8% from entry
+  stop_loss_pct: 0.20       # Exit when position down 20% from entry
+  max_open_trades: 4        # Max concurrent positions
+  bankroll: 200.0           # Starting wallet size in USD
+  kelly_fraction: 0.25      # Fraction of Kelly criterion to use (0.25 = quarter-Kelly)

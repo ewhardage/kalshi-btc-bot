@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pem
+.venv/
+venv/
+config.yaml
+logs/*.log
+logs/*.log.*
+!logs/.gitkeep
+.secrets.env
+*.db
